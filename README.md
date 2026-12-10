@@ -5,6 +5,7 @@
 - Castillo, John Rome
 - Dacquel, Jaycee
 - Maluenda Jonathan
+
 **A Windows desktop system for running a gym: member check-in, memberships and billing, personal-trainer booking, workout tracking, and digital ID cards. Data is stored in MongoDB.**
 
 FitDesk Central is a student project built with C# (Windows Forms) and MongoDB for a gym in the Philippines. Amounts are in Philippine pesos and times are in UTC+8.
